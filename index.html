@@ -24,8 +24,9 @@ a{color:#4E3A55}a:hover{color:#2F2235}
 .py-pil{transition:transform .2s}
 .py-person summary:hover .py-pil,.py-person[open] .py-pil{transform:translate(3px,3px)}
 .py-kort{animation:py-pop .18s ease-out}
-@keyframes py-pop{from{opacity:0;transform:translateX(-50%) scale(.95)}to{opacity:1;transform:translateX(-50%) scale(1)}}
-.py-person summary:hover{filter:brightness(0.97)}
+@keyframes py-pop{from{opacity:0;transform:translate(-50%,-50%) scale(.95)}to{opacity:1;transform:translate(-50%,-50%) scale(1)}}
+.py-person[open] summary::before{content:"";position:fixed;inset:0;z-index:55;background:rgba(78,58,85,.38);cursor:pointer}
+.py-person:not([open]) summary:hover{filter:brightness(0.97)}
 </style>
 <style>html{scroll-behavior:smooth}img{max-width:100%}</style>
 </head>
@@ -182,9 +183,13 @@ a{color:#4E3A55}a:hover{color:#2F2235}
 <figcaption style="width: 100%; display: flex; justify-content: center">
 <details class="py-person" style="position: relative">
 <summary aria-label="Läs mer om Petra" style="list-style: none; cursor: pointer; position: relative; display: inline-block; font-family: 'Zen Dots', sans-serif; font-weight: 400; font-size: 20px; background: #C5D6BE; border: 2px solid #4E3A55; border-radius: 999px; padding: 4px 34px 4px 18px">Petra<img src="bilder/pil-gron.png" alt="" aria-hidden="true" class="py-pil" style="position: absolute; left: calc(100% - 26px); top: 50%; height: 46px; width: auto; z-index: 2"></summary>
-<div class="py-kort" style="position: absolute; z-index: 30; top: calc(100% + 18px); left: 50%; transform: translateX(-50%); width: min(340px, 86vw); background: #FFFFFF; border: 3px solid #4E3A55; border-radius: 24px; padding: 16px; box-sizing: border-box; box-shadow: 6px 6px 0 #C5D6BE; text-align: left; font-size: 16px; line-height: 1.6">
-<img src="bilder/petra-hel.jpg" alt="Illustration av Petra som sitter på en pall" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 35%; border-radius: 16px; margin-bottom: 14px">
+<div class="py-kort" role="dialog" aria-label="Om Petra" style="position: fixed; z-index: 60; top: 50%; left: 50%; transform: translate(-50%, -50%); width: min(720px, 92vw); max-height: 90vh; overflow-y: auto; background: #FFFFFF; border: 3px solid #4E3A55; border-radius: 28px; padding: 24px; box-sizing: border-box; box-shadow: 8px 8px 0 #C5D6BE; text-align: left; font-size: 17px; line-height: 1.6; display: flex; flex-wrap: wrap; gap: 24px; align-items: center; justify-content: center; font-family: inherit; cursor: auto">
+<img src="bilder/petra-helfigur.jpg" alt="Illustration av Petra i hoodie och gröna byxor" style="display: block; flex: 0 0 auto; width: min(260px, 70vw); height: auto; border-radius: 18px; border: 2px solid #4E3A55">
+<div style="flex: 1 1 280px; min-width: 0">
+<p style="margin: 0 0 12px; font-family: 'Zen Dots', sans-serif; font-size: 26px">Petra</p>
 <p style="margin: 0 0 10px">Jag har arbetat mest i anpassad skola och är i dag en del av elevhälsoteamet (EHT) på en resursenhet.</p><p style="margin: 0 0 10px">Det jag tycker allra mest om är att vara detektiv: att nysta i vad just den här eleven behöver och skapa kreativa lösningar. Jag är övertygad om att det inte finns något barn som inte kan lära sig något.</p><p style="margin: 0">Samarbetet med vårdnadshavare och andra trygga vuxna runt eleven är avgörande. Digital utveckling tycker jag är både roligt och viktigt, och åldersadekvat material är tyvärr en bristvara. Det vill vi ändra på!</p>
+<p class="py-stang" style="margin: 8px 0 0; font-weight: 700; font-size: 15px; opacity: 0.75">Klicka utanför rutan för att stänga</p>
+</div>
 </div>
 </details>
 </figcaption>
@@ -194,9 +199,13 @@ a{color:#4E3A55}a:hover{color:#2F2235}
 <figcaption style="width: 100%; display: flex; justify-content: center">
 <details class="py-person" style="position: relative">
 <summary aria-label="Läs mer om Yvonne" style="list-style: none; cursor: pointer; position: relative; display: inline-block; font-family: 'Zen Dots', sans-serif; font-weight: 400; font-size: 20px; background: #D9C8EE; border: 2px solid #4E3A55; border-radius: 999px; padding: 4px 34px 4px 18px">Yvonne<img src="bilder/pil-lila.png" alt="" aria-hidden="true" class="py-pil" style="position: absolute; left: calc(100% - 26px); top: 50%; height: 46px; width: auto; z-index: 2"></summary>
-<div class="py-kort" style="position: absolute; z-index: 30; top: calc(100% + 18px); left: 50%; transform: translateX(-50%); width: min(340px, 86vw); background: #FFFFFF; border: 3px solid #4E3A55; border-radius: 24px; padding: 16px; box-sizing: border-box; box-shadow: 6px 6px 0 #D9C8EE; text-align: left; font-size: 16px; line-height: 1.6">
-<img src="bilder/yvonne-hel.jpg" alt="Illustration av Yvonne som pekar mot betraktaren" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 35%; border-radius: 16px; margin-bottom: 14px">
+<div class="py-kort" role="dialog" aria-label="Om Yvonne" style="position: fixed; z-index: 60; top: 50%; left: 50%; transform: translate(-50%, -50%); width: min(720px, 92vw); max-height: 90vh; overflow-y: auto; background: #FFFFFF; border: 3px solid #4E3A55; border-radius: 28px; padding: 24px; box-sizing: border-box; box-shadow: 8px 8px 0 #D9C8EE; text-align: left; font-size: 17px; line-height: 1.6; display: flex; flex-wrap: wrap; gap: 24px; align-items: center; justify-content: center; font-family: inherit; cursor: auto">
+<img src="bilder/yvonne-helfigur.jpg" alt="Illustration av Yvonne i lila skjorta och jeans" style="display: block; flex: 0 0 auto; width: min(260px, 70vw); height: auto; border-radius: 18px; border: 2px solid #4E3A55">
+<div style="flex: 1 1 280px; min-width: 0">
+<p style="margin: 0 0 12px; font-family: 'Zen Dots', sans-serif; font-size: 26px">Yvonne</p>
 <p style="margin: 0 0 10px">Jag har en bakgrund i förskolan och arbetar i dag med yngre elever. Jag har också erfarenhet av att undervisa i ämnen och ämnesområden i anpassad skola.</p><p style="margin: 0 0 10px">Jag tror på att alla kan, med rätt förutsättningar. Struktur ska man inte glömma bort: tydliga regler och rutiner ger trygghet. Och bildstöd är king!</p><p style="margin: 0">Det ska vara kul att gå i skolan och att lära sig. Därför arbetar jag med variation i repetitionen, en viktig balansgång.</p>
+<p class="py-stang" style="margin: 8px 0 0; font-weight: 700; font-size: 15px; opacity: 0.75">Klicka utanför rutan för att stänga</p>
+</div>
 </div>
 </details>
 </figcaption>
