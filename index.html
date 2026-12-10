@@ -11,6 +11,12 @@
 <style>
 body{margin:0;background:#FBEFE3}
 a{color:#4E3A55}a:hover{color:#2F2235}
+.py-exempel summary::-webkit-details-marker{display:none}
+.py-pilned{transition:transform .2s}
+.py-exempel[open] .py-pilned{transform:rotate(180deg)}
+.py-exempel summary:hover{filter:brightness(0.97)}
+.py-ned{animation:py-ned .2s ease-out}
+@keyframes py-ned{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
 .py-person summary::-webkit-details-marker{display:none}
 .py-pil{transition:transform .2s}
 .py-person summary:hover .py-pil,.py-person[open] .py-pil{transform:translate(3px,3px)}
@@ -95,26 +101,54 @@ a{color:#4E3A55}a:hover{color:#2F2235}
 <a href="https://skolmagi.nu/store/py-pedagogik/" style="display: inline-flex; align-items: center; gap: 10px; min-height: 54px; padding: 0 28px; border-radius: 999px; background: #4E3A55; color: #FBEFE3; font-weight: 700; font-size: 18px; text-decoration: none; box-shadow: 4px 4px 0 #B8A0DE">Se allt material på Skolmagi</a>
 <img src="bilder/petra-och-yvonne.jpg" alt="Petra och Yvonne vid ett bord med läsplatta, timer, bildschema och bildstödskort" style="width: 100%; display: block; height: auto; border-radius: 36px; border: 3px solid #4E3A55">
 </div>
-<div style="flex: 1 1 560px; min-width: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px">
+<div style="flex: 1 1 560px; min-width: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; align-items: start">
 <div style="background: #FFFFFF; border: 3px solid #4E3A55; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
 <img src="bilder/pratbubbla.png" alt="" style="width: 88px; height: 88px; object-fit: contain">
 <h3 style="margin: 0; font-family: Quantico, sans-serif; font-size: 22px; font-weight: 700">Social träning och självutveckling</h3>
 <p style="margin: 0; font-size: 17px; line-height: 1.6">Att förstå sig själv och andra, hantera känslor och fungera tillsammans.</p>
+<details class="py-exempel" style="margin-top: 4px">
+<summary style="list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; font-weight: 700; font-size: 16px; background: #C5D6BE; border: 2px solid #4E3A55; border-radius: 999px; padding: 6px 16px">Se exempel<span class="py-pilned" aria-hidden="true" style="display: inline-block">▾</span></summary>
+<div class="py-ned" style="margin-top: 14px; display: flex; flex-direction: column; gap: 8px">
+<img src="bilder/exempel/jag-tror-jag-vet.png" alt="Arbetsblad ”Jag tror eller jag vet?” med rutorna Händelse, Jag vet och Jag tror" loading="lazy" style="width: 100%; height: auto; display: block; border: 2px solid #4E3A55; border-radius: 16px; background: #FFFFFF">
+<p style="margin: 0; font-size: 15px; font-style: italic">Exempel: Jag tror eller jag vet?</p>
+</div>
+</details>
 </div>
 <div style="background: #FFFFFF; border: 3px solid #4E3A55; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
 <img src="bilder/mobil.png" alt="" style="width: 88px; height: 88px; object-fit: contain">
 <h3 style="margin: 0; font-family: Quantico, sans-serif; font-size: 22px; font-weight: 700">Lättare material för äldre elever</h3>
 <p style="margin: 0; font-size: 17px; line-height: 1.6">Enkelt att arbeta med, men utan att kännas barnsligt.</p>
+<details class="py-exempel" style="margin-top: 4px">
+<summary style="list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; font-weight: 700; font-size: 16px; background: #D9C8EE; border: 2px solid #4E3A55; border-radius: 999px; padding: 6px 16px">Se exempel<span class="py-pilned" aria-hidden="true" style="display: inline-block">▾</span></summary>
+<div class="py-ned" style="margin-top: 14px; display: flex; flex-direction: column; gap: 8px">
+<img src="bilder/exempel/skrivtrappan.png" alt="Skrivtrappan steg 1: välj en fråga och ta ställning ja eller nej" loading="lazy" style="width: 100%; height: auto; display: block; border: 2px solid #4E3A55; border-radius: 16px; background: #FFFFFF">
+<p style="margin: 0; font-size: 15px; font-style: italic">Exempel: Skrivtrappan</p>
+</div>
+</details>
 </div>
 <div style="background: #FFFFFF; border: 3px solid #4E3A55; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
 <img src="bilder/penna.png" alt="" style="width: 88px; height: 88px; object-fit: contain">
 <h3 style="margin: 0; font-family: Quantico, sans-serif; font-size: 22px; font-weight: 700">Arbetsblad, bildstöd och presentationer</h3>
 <p style="margin: 0; font-size: 17px; line-height: 1.6">Tydliga, lugna i formen och lätta att anpassa.</p>
+<details class="py-exempel" style="margin-top: 4px">
+<summary style="list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; font-weight: 700; font-size: 16px; background: #F7D2B5; border: 2px solid #4E3A55; border-radius: 999px; padding: 6px 16px">Se exempel<span class="py-pilned" aria-hidden="true" style="display: inline-block">▾</span></summary>
+<div class="py-ned" style="margin-top: 14px; display: flex; flex-direction: column; gap: 8px">
+<img src="bilder/exempel/amira-time.png" alt="Arbetsblad från Amira Time i engelska, avsnittet The Smell, med glosor att para ihop" loading="lazy" style="width: 100%; height: auto; display: block; border: 2px solid #4E3A55; border-radius: 16px; background: #FFFFFF">
+<p style="margin: 0; font-size: 15px; font-style: italic">Exempel: Amira Time</p>
+</div>
+</details>
 </div>
 <div style="background: #FFFFFF; border: 3px solid #4E3A55; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
 <img src="bilder/mugg.png" alt="" style="width: 88px; height: 88px; object-fit: contain">
 <h3 style="margin: 0; font-family: Quantico, sans-serif; font-size: 22px; font-weight: 700">Fortbildningsmaterial för pedagoger</h3>
 <p style="margin: 0; font-size: 17px; line-height: 1.6">Färdigt material som ni använder på egen hand, på arbetsplatsträffar, i kollegialt lärande eller för egen fördjupning.</p>
+<details class="py-exempel" style="margin-top: 4px">
+<summary style="list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; font-weight: 700; font-size: 16px; background: #B9CCF0; border: 2px solid #4E3A55; border-radius: 999px; padding: 6px 16px">Se exempel<span class="py-pilned" aria-hidden="true" style="display: inline-block">▾</span></summary>
+<div class="py-ned" style="margin-top: 14px; display: flex; flex-direction: column; gap: 8px">
+<img src="bilder/exempel/analysmodellen.png" alt="Bild ur fortbildningen: analysmodellen i fyra steg för case-arbete" loading="lazy" style="width: 100%; height: auto; display: block; border: 2px solid #4E3A55; border-radius: 16px; background: #FFFFFF">
+<p style="margin: 0; font-size: 15px; font-style: italic">Exempel: Case-arbete: analysmodellen</p>
+</div>
+</details>
 </div>
 </div>
 </div>
