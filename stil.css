@@ -114,17 +114,9 @@ h1 { font-size: clamp(34px, 3.3vw, 74px); line-height: 1.32; }
 .material h3 { hyphens: auto; overflow-wrap: anywhere; }
 
 /* På gång */
-#pa-gang { position: relative; overflow: hidden; background: var(--ton); padding: 88px 0; }
-#pa-gang .vag { position: absolute; left: 0; bottom: 0; width: 100%; height: 300px; }
+#pa-gang { position: relative; overflow: hidden; background: var(--ton); padding: 88px 0 120px; }
+#pa-gang .vag { position: absolute; left: 0; bottom: 0; width: 100%; height: 150px; }
 .gang { position: relative; }
-.gang { display: grid; grid-template-columns: 1.15fr 1fr; align-items: center; gap: 56px; }
-.gang h2 { margin-bottom: 18px; }
-.skiss { position: relative; width: min(500px, 100%); margin: auto; padding: 60px 50px 20px; }
-.dator { display: block; width: 100%; aspect-ratio: 420 / 270; }
-.skiss .kort, .skiss .platta { position: absolute; }
-.s1 { width: 100px; height: 100px; left: 0; top: 14px; transform: rotate(-12deg); color: #C8A1B8; }
-.s2 { width: 92px; height: 92px; right: 0; bottom: 0; transform: rotate(8deg); color: #B98BA9; --platta: #FFFDFB; }
-.s3 { right: 10px; top: 0; }
 .snart { display: inline-block; margin-top: 22px; padding: 7px 20px; border-radius: 99px; background: var(--vit); font-weight: 700; }
 
 /* Om oss */
@@ -208,7 +200,7 @@ dialog[open] { animation: fram .18s ease-out; }
   .logga { font-size: 19px; }
   .logga img { width: 54px; }
   section { padding: 76px 0; }
-  .om, .gang { gap: 40px; }
+  .om { gap: 40px; }
   .ledorden { gap: 20px; }
 }
 @media (max-width: 760px) {
@@ -235,10 +227,9 @@ dialog[open] { animation: fram .18s ease-out; }
   .material { padding: 12px 12px 22px; }
   .material-text { gap: 14px; padding: 18px 6px 0; }
   .platta.liten { width: 48px; height: 48px; }
-  .skiss { max-width: 340px; padding: 50px 30px 20px; }
   .s1, .s2 { width: 70px; height: 70px; } .s3 { width: 60px; height: 60px; }
   .materialen { grid-template-columns: 1fr; gap: 40px; margin-bottom: 48px; }
-  .gang, .om { grid-template-columns: 1fr; }
+  .om { grid-template-columns: 1fr; }
   .bilderna { display: grid; grid-template-columns: 1fr 1fr; gap: 22px 14px; }
   .bilderna li { width: auto; }
   .bilderna img { aspect-ratio: 1; }
@@ -263,3 +254,15 @@ dialog[open] { animation: fram .18s ease-out; }
 .pekare { position: absolute; right: -4px; bottom: -15px; width: 26px; height: 30px; pointer-events: none; transition: transform .2s; }
 .person:hover .pekare { transform: translate(-3px, -4px); }
 @media (prefers-reduced-motion: reduce) { .pekare { transition: none; } }
+
+/* Smakprovet i avsnittet På gång */
+.smakprov { position: relative; margin: 0; }
+.laptop { position: relative; margin: 0 5%; padding: 14px 14px 12px; border-radius: 18px 18px 0 0; background: #8D6C95; }
+.laptop::after { content: ""; position: absolute; left: -5.5%; right: -5.5%; top: 100%; height: 20px; border-radius: 3px 3px 16px 16px; background: linear-gradient(#8D6C95, #8D6C95) 50% 0 / 18% 7px no-repeat #6B5076; }
+.laptop .forstora { border: 0; border-radius: 7px; }
+.laptop img { display: block; width: 100%; height: auto; }
+.smakprov figcaption { display: flex; align-items: center; gap: 16px; margin: 20px 5% 0; padding-top: 20px; font-size: 17px; }
+.marke { flex: none; padding: 7px 16px; border-radius: 99px; background: var(--rosa); color: #fff; font-weight: 700; }
+.bladdra[hidden] { display: none; }
+.smakprover { display: grid; grid-template-columns: 1fr 1fr; gap: 48px 40px; }
+@media (max-width: 760px) { .smakprover { grid-template-columns: 1fr; } .laptop { padding: 9px 9px 8px; } .laptop::after { height: 14px; } }

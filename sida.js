@@ -63,6 +63,7 @@ document.querySelectorAll('.forstora').forEach((lank) => {
     if (e.ctrlKey || e.metaKey || e.shiftKey) return;
     e.preventDefault();
     grupp = [...document.querySelectorAll(`.forstora[data-grupp="${lank.dataset.grupp}"]`)];
+    visare.querySelector('.bladdra').hidden = grupp.length < 2;
     visa(grupp.indexOf(lank));
     visare.showModal();
   });
