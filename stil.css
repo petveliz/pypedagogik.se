@@ -261,8 +261,9 @@ dialog[open] { animation: fram .18s ease-out; }
 .laptop::after { content: ""; position: absolute; left: -5.5%; right: -5.5%; top: 100%; height: 20px; border-radius: 3px 3px 16px 16px; background: linear-gradient(#8D6C95, #8D6C95) 50% 0 / 18% 7px no-repeat #6B5076; }
 .laptop .forstora { border: 0; border-radius: 7px; }
 .laptop img { display: block; width: 100%; height: auto; }
-.smakprov figcaption { display: flex; align-items: center; gap: 16px; margin: 20px 5% 0; padding-top: 20px; font-size: 17px; }
-.marke { flex: none; padding: 7px 16px; border-radius: 99px; background: var(--rosa); color: #fff; font-weight: 700; }
+.smakprov figcaption { display: flex; align-items: flex-start; gap: 16px; margin: 20px 5% 0; padding-top: 20px; font-size: 17px; }
+.marke { flex: none; margin-top: 3px; padding: 7px 16px; border-radius: 99px; background: var(--rosa); color: #fff; font-weight: 700; }
 .bladdra[hidden] { display: none; }
 .smakprover { display: grid; grid-template-columns: 1fr 1fr; gap: 48px 40px; }
 @media (max-width: 760px) { .smakprover { grid-template-columns: 1fr; } .laptop { padding: 9px 9px 8px; } .laptop::after { height: 14px; } }
+@media (max-width: 1000px) { .smakprov figcaption { flex-direction: column; gap: 10px; } }
