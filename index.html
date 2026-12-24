@@ -4,300 +4,190 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PY Pedagogik – kreativa specialpedagogiska lösningar</title>
-<meta name="description" content="PY Pedagogik gör specialpedagogiskt material med eleven i centrum: bildstöd, anpassningar och stegvisa uppgifter. Hitta materialet i vår butik på Skolmagi.">
-<link rel="icon" type="image/png" href="bilder/py-logga.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Zen+Dots&amp;family=Syncopate:wght@400;700&amp;family=Quantico:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet">
-<style>
-body{margin:0;background:#FBEFE3}
-a{color:#4E3A55}a:hover{color:#2F2235}
-.py-exempel summary::-webkit-details-marker{display:none}
-.py-pilned{transition:transform .2s}
-.py-exempel[open] .py-pilned{transform:rotate(180deg)}
-.py-exempel summary:hover{filter:brightness(0.97)}
-.py-moln{transition:transform .2s}
-@media (max-width: 1000px){.py-mitt{display:none}}
-.py-moln:hover{transform:translateY(-4px) rotate(-2deg)}
-.py-ned{animation:py-ned .2s ease-out}
-@keyframes py-ned{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
-.py-person summary::-webkit-details-marker{display:none}
-.py-pil{transition:transform .2s}
-.py-person summary:hover .py-pil,.py-person[open] .py-pil{transform:translate(3px,3px)}
-.py-kort{animation:py-pop .18s ease-out}
-@keyframes py-pop{from{opacity:0;transform:translate(-50%,-50%) scale(.95)}to{opacity:1;transform:translate(-50%,-50%) scale(1)}}
-.py-person[open] summary::before{content:"";position:fixed;inset:0;z-index:55;background:rgba(78,58,85,.38);cursor:pointer}
-.py-person:not([open]) summary:hover{filter:brightness(0.97)}
-</style>
-<style>html{scroll-behavior:smooth}img{max-width:100%}</style>
+<meta name="description" content="Petra och Yvonne är två speciallärare som gör tydligt, åldersadekvat och lättanpassat material med grund i bildstöd och AKK.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="sv_SE">
+<meta property="og:site_name" content="PY Pedagogik">
+<meta property="og:title" content="PY Pedagogik">
+<meta property="og:description" content="Kreativa specialpedagogiska lösningar som gör vardagen PYttelite enklare.">
+<meta property="og:image" content="http://pypedagogik.se/bilder/delning.jpg">
+<meta name="theme-color" content="#FAF5EF">
+<link rel="icon" type="image/png" href="bilder/favicon.png">
+<link rel="apple-touch-icon" href="bilder/ikon-180.png">
+<link rel="preload" href="typsnitt/zen-dots-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="stil.css">
 </head>
 <body>
-<div style="font-family: Quantico, system-ui, sans-serif; color: #4E3A55; background: #FBEFE3; min-height: 100vh">
+<svg width="0" height="0" class="gomd" aria-hidden="true">
+  <defs><linearGradient id="regnbage" gradientUnits="userSpaceOnUse" x1="22" y1="0" x2="278" y2="0"><stop offset="0" stop-color="#EFB3CB"/><stop offset=".2" stop-color="#F6C9CC"/><stop offset=".38" stop-color="#FBE3B4"/><stop offset=".5" stop-color="#F3F0BC"/><stop offset=".62" stop-color="#C9E3C4"/><stop offset=".76" stop-color="#BCD3E6"/><stop offset=".9" stop-color="#B7A3D4"/><stop offset="1" stop-color="#A888C4"/></linearGradient><path id="attan" fill="none" d="M150 80C124 49 103 34 78 34a46 46 0 0 0 0 92c25 0 46-15 72-46s47-46 72-46a46 46 0 0 1 0 92c-25 0-46-15-72-46z"/></defs>
+  <symbol id="i-chat" viewBox="0 0 48 48"><path fill="currentColor" d="M11 10h26a5 5 0 0 1 5 5v15a5 5 0 0 1-5 5v7l-8-7H11a5 5 0 0 1-5-5V15a5 5 0 0 1 5-5z"/><g fill="var(--platta)"><circle cx="16" cy="22.500" r="2.200"/><circle cx="24" cy="22.500" r="2.200"/><circle cx="32" cy="22.500" r="2.200"/></g></symbol>
+  <symbol id="i-pussel" viewBox="0 0 48 48"><path fill="currentColor" d="M8 14h10.500c-2.500-3.500-.5-8 3.500-8s6 4.500 3.500 8H36v10.500c3.500-2.500 8-.5 8 3.500s-4.500 6-8 3.500V42H25.500c2.500-3.500.5-8-3.500-8s-6 4.500-3.500 8H8V31.500c3.500 2.500 8 .5 8-3.500s-4.500-6-8-3.500z"/></symbol>
+  <symbol id="i-hjarta" viewBox="0 0 48 48"><path fill="currentColor" d="M24 42C10 32 5 25 5 17.500 5 11 9.500 7 14.500 7c4 0 7.500 2.300 9.500 6 2-3.700 5.500-6 9.500-6C38.500 7 43 11 43 17.500 43 25 38 32 24 42z"/></symbol>
+  <symbol id="i-delta" viewBox="0 0 48 48"><path fill="currentColor" d="M24 42C10 32 5 25 5 17.500 5 11 9.500 7 14.500 7c4 0 7.500 2.300 9.500 6 2-3.700 5.500-6 9.500-6C38.500 7 43 11 43 17.500 43 25 38 32 24 42z"/><path fill="none" stroke="var(--platta)" stroke-width="2.800" d="M24 22c-3.500-5-10.500-5-10.500 0s7 5 10.500 0 10.500-5 10.500 0-7 5-10.500 0z"/></symbol>
+  <symbol id="i-lampa" viewBox="0 0 48 48"><path fill="currentColor" d="M24 9c-7.200 0-12 5-12 11.500 0 4.300 2.200 7 4.300 9.500 1.300 1.500 1.700 2.600 1.700 4h12c0-1.400.4-2.500 1.700-4 2.100-2.500 4.300-5.200 4.300-9.500C36 14 31.200 9 24 9zM18.500 36.500h11V39a3.500 3.500 0 0 1-3.500 3.500h-4a3.500 3.500 0 0 1-3.500-3.500z"/><path fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" d="M24 2.500v2.500M8.500 8l2 2M39.500 8l-2 2M4 21h2.700M44 21h-2.700"/></symbol>
+  <symbol id="i-trappa" viewBox="0 0 48 48"><path fill="currentColor" d="M5 42V33.500h9.500V25H24v-8.500h9.500V8H43v34z"/></symbol>
+  <symbol id="i-bok" viewBox="0 0 48 48"><path fill="currentColor" d="M5 10c7-1.800 13-.8 17.500 2.500V40C18 37 12 36 5 37.500zM43 10c-7-1.800-13-.8-17.500 2.500V40C30 37 36 36 43 37.500z"/></symbol>
+  <symbol id="i-mugg" viewBox="0 0 48 48"><path fill="currentColor" d="M8 18h26v15a8 8 0 0 1-8 8H16a8 8 0 0 1-8-8z"/><path fill="none" stroke="currentColor" stroke-width="3.200" d="M34 22h3a5 5 0 0 1 0 11h-3"/><path fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" d="M16 13c-2-2.500 2-4 0-6.500M25 13c-2-2.500 2-4 0-6.500"/></symbol>
+  <symbol id="i-papper" viewBox="0 0 48 48"><path fill="currentColor" d="M14 5h20a4 4 0 0 1 4 4v30a4 4 0 0 1-4 4H14a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4z"/><g fill="none" stroke="var(--platta)" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"><path d="M15 15l2 2 3.500-4M25 15.500h8M15 25l2 2 3.500-4M25 25.500h8M15 35l2 2 3.500-4M25 35.500h8"/></g></symbol>
+  <symbol id="i-evig" viewBox="0 -10 300 195"><g transform="rotate(-13 150 86)" stroke-linejoin="round"><use href="#attan" x="1.500" y="6" stroke="#7D5478" stroke-width="47"/><use href="#attan" stroke="#7D5478" stroke-width="47"/><use href="#attan" stroke="url(#regnbage)" stroke-width="36"/><use href="#attan" stroke="#fff" stroke-opacity=".5" stroke-width="36"/><use href="#attan" x=".6" y="2.200" stroke="url(#regnbage)" stroke-width="32.500"/></g></symbol>
+  <symbol id="i-nusen" viewBox="0 0 150 120"><rect width="150" height="120" rx="14" fill="currentColor"/><rect x="9" y="9" width="132" height="102" rx="6" fill="var(--platta)"/><g fill="none" stroke="currentColor" stroke-width="3.500"><path d="M75 9v102M9 42h132"/><circle cx="42" cy="77" r="19"/><path stroke-linecap="round" d="M42 65v12l8 5"/><path stroke-linejoin="round" d="M108 58l6 12.500 13.500 1.800-10 9.500 2.500 13.700-12-6.500-12 6.500 2.500-13.700-10-9.500 13.500-1.800z"/></g><g fill="currentColor" font-family="Quantico,sans-serif" font-weight="700" font-size="17.5" text-anchor="middle"><text x="42" y="32">FÖRST</text><text x="108" y="32">SEN</text></g></symbol>
+  <symbol id="i-bildstod" viewBox="0 0 130 130"><rect width="130" height="130" rx="16" fill="currentColor"/><rect x="10" y="10" width="110" height="110" rx="6" fill="var(--platta)"/><path stroke="currentColor" stroke-width="3.500" d="M65 10v110M10 65h110"/><g fill="currentColor"><circle cx="38" cy="29" r="8"/><path d="M23 55c0-10 6-15 15-15s15 5 15 15z"/><path d="M79 44c-2-3 1.500-5 4-2.500l3 3V25c0-3.400 4.500-3.400 4.500 0v-3c0-3.500 4.800-3.500 4.800 0v3c0-3 4.500-3 4.500 0v5c0-2.600 4-2.600 4 0v13c0 8-4 13-11 13-6 0-9-3-14.800-12z"/><circle cx="38" cy="92" r="16"/><path d="M92 75l5.500 11.200 12.500 1.800-9 8.700 2.100 12.300L92 103.200 80.900 109l2.100-12.300-9-8.700 12.500-1.800z"/></g><g fill="var(--platta)"><circle cx="32.500" cy="88" r="2.200"/><circle cx="43.500" cy="88" r="2.200"/></g><path fill="none" stroke="var(--platta)" stroke-width="2.600" stroke-linecap="round" d="M30 96.500c4 5 12 5 16 0"/></symbol>
+  <symbol id="i-lista" viewBox="0 0 110 110"><rect width="110" height="110" rx="14" fill="var(--platta)"/><g fill="none" stroke="currentColor" stroke-width="3.600" stroke-linecap="round" stroke-linejoin="round"><rect x="18" y="18" width="17" height="17" rx="2"/><rect x="18" y="46" width="17" height="17" rx="2"/><rect x="18" y="74" width="17" height="17" rx="2"/><path d="M22 26l4 4 10-12M22 54l4 4 10-12M22 82l4 4 10-12M48 27h43M48 55h43M48 83h43"/></g></symbol>
+  <symbol id="i-dator" viewBox="0 0 420 270"><rect x="50" y="8" width="320" height="212" rx="18" fill="#8D6C95"/><rect x="66" y="24" width="288" height="180" rx="8" fill="#FFFDFB"/><path fill="#6B5076" d="M14 220h392l-14 26a16 16 0 0 1-14 8H42a16 16 0 0 1-14-8z"/><path fill="#8D6C95" d="M170 220h80l-6 10h-68z"/><rect x="84" y="44" width="116" height="80" rx="8" fill="#EEE1E9"/><circle cx="172" cy="66" r="9" fill="#C8A1B8"/><path fill="#C8A1B8" d="M92 118l34-42 24 28 12-12 26 26z"/><rect x="216" y="44" width="120" height="80" rx="8" fill="#C8A1B8"/><path fill="#FFFDFB" stroke="#FFFDFB" stroke-width="6" stroke-linejoin="round" d="M266 68l26 16-26 16z"/><g fill="none" stroke-width="9" stroke-linecap="round"><path stroke="#A9C3AE" d="M90 146h134"/><path stroke="#D9BFD0" d="M90 166h160M90 186h96"/></g><path fill="#8A4A7C" stroke="#FFFDFB" stroke-width="5" stroke-linejoin="round" d="M270 140l52 20-22 9 13 21-13 8-13-21-15 17z"/></symbol>
+  <symbol id="i-brev-stjarna" viewBox="0 0 64 46"><rect x="2" y="2" width="60" height="42" rx="7" fill="#EEE1E9" stroke="currentColor" stroke-width="2.500"/><path fill="none" stroke="currentColor" stroke-width="2.500" d="M4 6l28 20L60 6"/><path fill="currentColor" d="M32 14l3.700 7.500 8.300 1.200-6 5.800 1.400 8.200-7.400-3.900-7.400 3.900 1.400-8.200-6-5.800 8.300-1.200z"/></symbol>
+  <symbol id="i-brev-hjarta" viewBox="0 0 64 46"><rect x="2" y="2" width="60" height="42" rx="7" fill="#EEE1E9" stroke="currentColor" stroke-width="2.500"/><path fill="none" stroke="currentColor" stroke-width="2.500" d="M4 6l28 20L60 6"/><path fill="currentColor" d="M32 37c-7.500-5-10-8.700-10-12.500 0-6 7.500-7 10-1.700 2.500-5.300 10-4.300 10 1.700 0 3.800-2.500 7.500-10 12.500z"/></symbol>
+<symbol id="i-pekare" viewBox="0 0 24 28"><path d="M4 3v19l4.9-4.5 3.4 7.6 4-1.8-3.4-7.4h6.8z" fill="#B98BA9" stroke="#FFFDFB" stroke-width="4.6" stroke-linejoin="round"/><path d="M4 3v19l4.9-4.5 3.4 7.6 4-1.8-3.4-7.4h6.8z" fill="#B98BA9" stroke="#483751" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+</svg>
+  <a class="hoppa" href="#innehall">Hoppa till innehållet</a>
+  <header class="topp" id="top">
+    <div class="ram topp-rad">
+      <a class="logga" href="#top"><img src="bilder/logga-160.webp" width="160" height="164" alt=""><span>PY Pedagogik</span></a>
+      <button type="button" class="meny-knapp" aria-expanded="false" aria-controls="meny">Meny</button>
+      <nav id="meny" aria-label="Huvudmeny">
+        <a href="#ledord">Våra ledord</a>
+        <a href="#butiken">Materialet</a>
+        <a href="#pa-gang">På gång</a>
+        <a href="#om-oss">Om oss</a>
+        <a href="#galleri">Galleri</a>
+      </nav>
+    </div>
+  </header>
 
-<div aria-hidden="true" style="height: 20px; background-color: #FBEFE3; background-image: repeating-conic-gradient(#B9CCF0 0 25%, #FBEFE3 0 50%); background-size: 20px 20px"></div>
+  <main id="innehall" tabindex="-1">
+    <section class="start">
+      <div class="dekor" aria-hidden="true">
+        <img class="vag" src="bilder/vag.svg" alt="">
+        <span class="platta d1"><svg class="ik" aria-hidden="true"><use href="#i-chat"/></svg></span><span class="platta d2"><svg class="ik" aria-hidden="true"><use href="#i-pussel"/></svg></span><svg class="kort d3" aria-hidden="true"><use href="#i-nusen"/></svg>
+        <svg class="kort d4" aria-hidden="true"><use href="#i-bildstod"/></svg><span class="platta d5"><svg class="ik" aria-hidden="true"><use href="#i-hjarta"/></svg></span><svg class="kort d6" aria-hidden="true"><use href="#i-lista"/></svg>
+        <img class="vaxt" src="bilder/vaxt.webp" alt=""><img class="pennor" src="bilder/pennor.webp" alt="">
+      </div>
+      <div class="start-text">
+        <h1><span class="fore">Kreativa specialpedagogiska lösningar som</span> gör vardagen <span class="rad"><span class="py">PY</span>ttelite enklare</span></h1>
+        <p class="ingress">Vi är Petra och Yvonne, två speciallärare som skapar tydligt, åldersadekvat och lättanpassat material med grund i bildstöd och AKK.</p>
+        <svg class="evig" aria-hidden="true"><use href="#i-evig"/></svg>
+        <div class="knappar"><a class="knapp" href="https://skolmagi.nu/store/py-pedagogik/">Till vår butik på Skolmagi</a><a class="knapp" href="https://teachacademy.se/kreator/py-pedagogik/">Till vår butik på Teach Academy</a></div>
+      </div>
+      <div class="paret">
+        <img src="bilder/yvonne-portratt-480.webp" srcset="bilder/yvonne-portratt-480.webp 480w, bilder/yvonne-portratt-900.webp 900w" sizes="(max-width: 1199px) 56vw, 36vw" width="900" height="900" alt="Yvonne">
+        <img src="bilder/petra-portratt-480.webp" srcset="bilder/petra-portratt-480.webp 480w, bilder/petra-portratt-900.webp 900w" sizes="(max-width: 1199px) 56vw, 36vw" width="900" height="900" alt="Petra">
+      </div>
+    </section>
 
-<header style="max-width: 1160px; margin: 0 auto; padding: 20px 24px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
-<a href="#top" style="display: flex; align-items: center; gap: 14px; text-decoration: none; color: #4E3A55">
-<img src="bilder/py-logga.png" alt="PY Pedagogik logga" style="width: 76px; height: 76px; object-fit: contain">
-<span style="display: flex; flex-direction: column; gap: 2px">
-<span style="font-family: 'Zen Dots', sans-serif; font-weight: 400; font-size: 26px">PY Pedagogik</span>
-<span style="font-family: Syncopate, sans-serif; font-weight: 700; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase">kreativa specialpedagogiska lösningar</span>
-</span>
-</a>
-<nav aria-label="Huvudmeny" style="display: flex; flex-wrap: wrap; gap: 8px; font-weight: 700; font-size: 17px">
-<a href="#ledord" style="color: #4E3A55; text-decoration: none; padding: 10px 16px; border-radius: 999px; background: #F7D2B5">Våra ledord</a>
-<a href="#butiken" style="color: #4E3A55; text-decoration: none; padding: 10px 16px; border-radius: 999px; background: #D9C8EE">Materialet</a>
-<a href="#pa-gang" style="color: #4E3A55; text-decoration: none; padding: 10px 16px; border-radius: 999px; background: #C5D6BE">På gång</a>
-<a href="#om-oss" style="color: #4E3A55; text-decoration: none; padding: 10px 16px; border-radius: 999px; background: #B9CCF0">Om oss</a>
-<a href="#galleri" style="color: #4E3A55; text-decoration: none; padding: 10px 16px; border-radius: 999px; background: #E3B3BE">Galleri</a>
-</nav>
-</header>
+    <section id="ledord" class="ton">
+      <div class="ram">
+        <div class="rubrik"><p class="over">Så tänker vi</p><h2>Tre ledord</h2></div>
+        <ul class="ledorden">
+        <li class="ledord-kort">
+          <div class="ledord-text"><span class="platta"><svg class="ik" aria-hidden="true"><use href="#i-lampa"/></svg></span><h3>Förstå</h3><p>Material som gör det tydligt vad som ska göras och varför.</p></div>
+          <a class="forstora" href="bilder/forsta-1200.webp" data-grupp="ledord" data-text="Förstå"><img src="bilder/forsta-500.webp" srcset="bilder/forsta-500.webp 500w, bilder/forsta-1200.webp 1200w" sizes="(max-width: 760px) 40vw, 370px" width="1200" height="1697" alt="Bildinstruktion: apelsin med kryddnejlika, i sex steg" loading="lazy" decoding="async"></a>
+        </li>
+        <li class="ledord-kort">
+          <div class="ledord-text"><span class="platta"><svg class="ik" aria-hidden="true"><use href="#i-delta"/></svg></span><h3>Delta</h3><p>Anpassningar så att alla har sin röst och kamratskap.</p></div>
+          <a class="forstora" href="bilder/delta-1200.webp" data-grupp="ledord" data-text="Delta"><img src="bilder/delta-500.webp" srcset="bilder/delta-500.webp 500w, bilder/delta-1200.webp 1200w" sizes="(max-width: 760px) 40vw, 370px" width="1200" height="1697" alt="Två elever ligger på kuddar och målar som Frida Kahlo" loading="lazy" decoding="async"></a>
+        </li>
+        <li class="ledord-kort">
+          <div class="ledord-text"><span class="platta"><svg class="ik" aria-hidden="true"><use href="#i-trappa"/></svg></span><h3>Lyckas</h3><p>Alla måste få känna att de lyckas, i stort som smått.</p></div>
+          <a class="forstora" href="bilder/lyckas-1200.webp" data-grupp="ledord" data-text="Lyckas"><img src="bilder/lyckas-500.webp" srcset="bilder/lyckas-500.webp 500w, bilder/lyckas-1200.webp 1200w" sizes="(max-width: 760px) 40vw, 370px" width="1200" height="1697" alt="Elev med guldmedalj framför en bild på Nobelmedaljen" loading="lazy" decoding="async"></a>
+        </li>
+        </ul>
+      </div>
+    </section>
 
-<section id="top" aria-label="Kreativa specialpedagogiska lösningar" style="background: #FBEFE3">
-<img src="bilder/banner.jpg" alt="Kreativa specialpedagogiska lösningar" style="display: block; width: 100%; height: auto; min-height: 240px; max-height: 600px; object-fit: cover; object-position: center top">
-</section>
+    <section id="butiken">
+      <div class="ram">
+        <div class="rubrik"><span class="platta rubrik-ikon"><svg class="ik" aria-hidden="true"><use href="#i-hjarta"/></svg></span><p class="over">I butiken</p><h2>Det här hittar du</h2>
+        <p>Allt börjar med frågan: vad behöver just den här eleven för att förstå, delta och må bra?</p></div>
+        <ul class="materialen">
+        <li class="material">
+          <a class="forstora" href="bilder/jagtror-555.webp" data-grupp="material" data-text="Exempel: Jag tror eller jag vet?"><img src="bilder/jagtror-555.webp" width="555" height="624" alt="Arbetsblad ”Jag tror eller jag vet?” med rutorna Händelse, Jag vet och Jag tror" loading="lazy" decoding="async"></a>
+          <div class="material-text"><span class="platta liten"><svg class="ik" aria-hidden="true"><use href="#i-chat"/></svg></span><div><h3>Social träning och självutveckling</h3><p>Att förstå sig själv och andra, hantera känslor och fungera tillsammans.</p><p class="exempel">Exempel: Jag tror eller jag vet?</p></div></div>
+        </li>
+        <li class="material">
+          <a class="forstora" href="bilder/skrivtrappan-586.webp" data-grupp="material" data-text="Exempel: Skrivtrappan"><img src="bilder/skrivtrappan-586.webp" width="586" height="589" alt="Skrivtrappan steg 1: välj en fråga och ta ställning ja eller nej" loading="lazy" decoding="async"></a>
+          <div class="material-text"><span class="platta liten"><svg class="ik" aria-hidden="true"><use href="#i-bok"/></svg></span><div><h3>Lättare material för äldre elever</h3><p>Tydligt och åldersanpassat. För att alla förtjänar att känna sig respekterade i lärandet.</p><p class="exempel">Exempel: Skrivtrappan</p></div></div>
+        </li>
+        <li class="material">
+          <a class="forstora" href="bilder/amira-583.webp" data-grupp="material" data-text="Exempel: Amira Time"><img src="bilder/amira-583.webp" width="583" height="608" alt="Arbetsblad från Amira Time i engelska, avsnittet The Smell, med glosor att para ihop" loading="lazy" decoding="async"></a>
+          <div class="material-text"><span class="platta liten"><svg class="ik" aria-hidden="true"><use href="#i-papper"/></svg></span><div><h3>Arbetsblad, bildstöd och presentationer</h3><p>Tydlighet, integritet och tydlig arbetsgång. Eleverna ska förstå syfte och mål!</p><p class="exempel">Exempel: Amira Time</p></div></div>
+        </li>
+        <li class="material">
+          <a class="forstora" href="bilder/analys-891.webp" data-grupp="material" data-text="Exempel: Case-arbete → analysmodellen"><img src="bilder/analys-891.webp" width="891" height="496" alt="Bild ur fortbildningen: analysmodellen i fyra steg för case-arbete" loading="lazy" decoding="async"></a>
+          <div class="material-text"><span class="platta liten"><svg class="ik" aria-hidden="true"><use href="#i-mugg"/></svg></span><div><h3>Fortbildningsmaterial för pedagoger</h3><p>Färdigt material för APT, kollegialt lärande, egen fördjupning eller inspiration.</p><p class="exempel">Exempel: Case-arbete → analysmodellen</p></div></div>
+        </li>
+        </ul>
+        <div class="knappar"><a class="knapp" href="https://skolmagi.nu/store/py-pedagogik/">Vårt material på Skolmagi</a><a class="knapp" href="https://teachacademy.se/kreator/py-pedagogik/">Vårt material på Teach Academy</a></div>
+      </div>
+    </section>
 
-<section style="max-width: 1160px; margin: 0 auto; padding: 64px 24px 88px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 24px">
-<p style="margin: 0; font-family: Syncopate, sans-serif; font-weight: 700; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; background: #FFFFFF; border: 2px solid #4E3A55; border-radius: 999px; padding: 6px 16px">Material med eleven i centrum</p>
-<img src="bilder/stjarnor.png" alt="" style="width: 160px; height: auto">
-<h1 style="margin: 0; font-family: 'Zen Dots', sans-serif; font-weight: 400; font-size: 54px; line-height: 1.15">Gör vardagen <span style="color: #9C5F8E">PY</span>ttelite enklare</h1>
-<p style="margin: 0; font-size: 21px; line-height: 1.6; max-width: 640px">Vi är Petra och Yvonne, två speciallärare som skapar tydligt, åldersadekvat och lättanpassat material med grund i bildstöd och AKK.</p>
-<div style="display: flex; flex-direction: column; align-items: center; gap: 20px; padding-top: 8px">
-<a href="#om-oss" class="py-moln" aria-label="Vi är PY: läs mer om oss" style="position: relative; display: block; width: 300px; max-width: 80vw; margin-left: -48px; filter: drop-shadow(0 6px 10px rgba(78, 58, 85, 0.18)); text-decoration: none; color: #4E3A55"><img src="bilder/vi-ar-py-moln.png" alt="" style="width: 100%; height: auto; display: block"><span style="position: absolute; left: 55.9%; top: 31%; transform: translate(-50%, -50%); opacity: 0.7; mix-blend-mode: multiply; font-family: 'Zen Dots', sans-serif; font-size: 27px; white-space: nowrap">Vi är <span style="color: #9C5F8E">PY</span></span></a>
-<div style="display: flex; flex-direction: column; align-items: stretch; gap: 14px">
-<a href="https://skolmagi.nu/store/py-pedagogik/" style="display: inline-flex; align-items: center; justify-content: center; gap: 10px; box-sizing: border-box; width: 360px; max-width: 100%; min-height: 56px; padding: 0 24px; border-radius: 999px; background: #E3B3BE; color: #4E3A55; border: 3px solid #4E3A55; font-weight: 700; font-size: 18px; text-align: center; text-decoration: none; box-shadow: 4px 4px 0 #4E3A55">Till vår butik på Skolmagi</a>
-<a href="https://teachacademy.se/kreator/py-pedagogik/" style="display: inline-flex; align-items: center; justify-content: center; gap: 10px; box-sizing: border-box; width: 360px; max-width: 100%; min-height: 56px; padding: 0 24px; border-radius: 999px; background: #E3B3BE; color: #4E3A55; border: 3px solid #4E3A55; font-weight: 700; font-size: 18px; text-align: center; text-decoration: none; box-shadow: 4px 4px 0 #4E3A55">Till vår butik på Teach Academy</a>
-</div>
-</div>
-</section>
+    <section id="pa-gang">
+      <img class="vag" src="bilder/vag.svg" alt="" loading="lazy">
+      <div class="ram gang">
+        <div><p class="over">På gång</p><h2>Interaktiva digitala läromedel</h2>
+        <p>Just nu arbetar vi med interaktiva digitala läromedel för differentiering, social träning och anpassningar. Håll utkik, snart finns de här!</p>
+        <p class="snart">Kommer snart</p></div>
+        <div class="skiss" aria-hidden="true"><svg class="dator" aria-hidden="true"><use href="#i-dator"/></svg><svg class="kort s1" aria-hidden="true"><use href="#i-bildstod"/></svg><svg class="kort s2" aria-hidden="true"><use href="#i-lista"/></svg><span class="platta s3"><svg class="ik" aria-hidden="true"><use href="#i-lampa"/></svg></span></div>
+      </div>
+    </section>
 
-<section id="ledord" style="background-color: #FBEFE3; background-image: repeating-conic-gradient(#C9D7F3 0 25%, #FBEFE3 0 50%); background-size: 64px 64px; padding: 88px 24px">
-<div style="max-width: 1160px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px">
-<div style="align-self: flex-start; background: #FFFFFF; border: 3px solid #4E3A55; border-radius: 28px; padding: 18px 28px; display: flex; flex-direction: column; gap: 6px">
-<p style="margin: 0; font-family: Syncopate, sans-serif; font-weight: 700; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase">Så tänker vi</p>
-<h2 style="margin: 0; font-family: 'Zen Dots', sans-serif; font-weight: 400; font-size: 40px">Tre ledord</h2>
-</div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px">
-<div style="background: #F7D2B5; border: 3px solid #4E3A55; border-radius: 28px; padding: 32px; display: flex; flex-direction: column; gap: 12px">
-<img src="bilder/glodlampa.png" alt="" style="width: 96px; height: 96px; object-fit: contain">
-<div style="font-family: 'Zen Dots', sans-serif; font-weight: 400; font-size: 34px">Förstå</div>
-<p style="margin: 0; font-size: 21px; font-weight: 700; line-height: 1.4">Material som gör det tydligt vad som ska göras och varför.</p>
-<img class="py-bildruta" data-bild="Förstå" src="bilder/ledord/forsta-a4.jpg" alt="Bildinstruktion: apelsin med kryddnejlika" style="margin-top: auto; display: block; width: 100%; aspect-ratio: 210 / 297; object-fit: cover; background: #fff; border: 3px solid #4E3A55; border-radius: 20px; box-sizing: border-box">
-</div>
-<div style="background: #C5D6BE; border: 3px solid #4E3A55; border-radius: 28px; padding: 32px; display: flex; flex-direction: column; gap: 12px">
-<img src="bilder/hjarta.png" alt="" style="width: 96px; height: 96px; object-fit: contain">
-<div style="font-family: 'Zen Dots', sans-serif; font-weight: 400; font-size: 34px">Delta</div>
-<p style="margin: 0; font-size: 21px; font-weight: 700; line-height: 1.4">Anpassningar så att alla har sin röst och kamratskap.</p>
-<img class="py-bildruta" data-bild="Delta" src="bilder/ledord/delta-v3.jpg" alt="Två elever ligger på kuddar och målar som Frida Kahlo" style="margin-top: auto; display: block; width: 100%; aspect-ratio: 210 / 297; object-fit: cover; background: #fff; border: 3px solid #4E3A55; border-radius: 20px; box-sizing: border-box">
-</div>
-<div style="background: #D9C8EE; border: 3px solid #4E3A55; border-radius: 28px; padding: 32px; display: flex; flex-direction: column; gap: 12px">
-<img src="bilder/trappa.png" alt="" style="width: 96px; height: 96px; object-fit: contain">
-<div style="font-family: 'Zen Dots', sans-serif; font-weight: 400; font-size: 34px">Lyckas</div>
-<p style="margin: 0; font-size: 21px; font-weight: 700; line-height: 1.4">Alla måste få känna att de lyckas, i stort som smått.</p>
-<img class="py-bildruta" data-bild="Lyckas" src="bilder/ledord/lyckas-v2.jpg" alt="Elev med guldmedalj framför en bild på Nobelmedaljen" style="margin-top: auto; display: block; width: 100%; aspect-ratio: 210 / 297; object-fit: cover; background: #fff; border: 3px solid #4E3A55; border-radius: 20px; box-sizing: border-box">
-</div>
-</div>
-</div>
-</section>
+    <section id="om-oss">
+      <div class="ram om">
+        <div><p class="over">Om oss</p><h2>Hej, vi är Petra och Yvonne!</h2>
+        <div class="om-knappar"><button type="button" class="person" data-dialog="om-petra"><img src="bilder/petra-rund-480.webp" width="480" height="495" alt="" loading="lazy" decoding="async"><span class="lank">Läs mer om Petra<svg class="pekare" aria-hidden="true"><use href="#i-pekare"/></svg></span></button><button type="button" class="person" data-dialog="om-yvonne"><img src="bilder/yvonne-rund-480.webp" width="480" height="495" alt="" loading="lazy" decoding="async"><span class="lank">Läs mer om Yvonne<svg class="pekare" aria-hidden="true"><use href="#i-pekare"/></svg></span></button></div></div>
+        <div><p>Vi är två speciallärare med ett stort hjärta för elever som tänker, lär och kommunicerar på sitt eget sätt. Vi tror på ett relationellt förhållningssätt och trygga vuxna runt eleven för att lyckas.</p>
+        <p>När eleven förstår vad som förväntas, vågar försöka och får lyckas växer både självkänslan och lusten att lära. Vi hoppas kunna bidra med inspiration, tankar och konkret material för att alla barn och unga förtjänar att lyckas.</p></div>
+      </div>
+    </section>
 
-<section id="butiken" style="padding: 88px 24px">
-<div style="max-width: 1160px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
-<div style="display: flex; flex-direction: column; gap: 12px">
-<p style="margin: 0; font-family: Syncopate, sans-serif; font-weight: 700; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase">I butiken</p>
-<h2 style="margin: 0; font-family: 'Zen Dots', sans-serif; font-weight: 400; font-size: 40px">Det här hittar du</h2>
-<p style="margin: 0; font-size: 19px; line-height: 1.6">Allt börjar med frågan: vad behöver just den här eleven för att förstå, delta och må bra?</p>
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-start">
-<div style="flex: 0 1 400px; min-width: 260px; max-width: 400px; display: flex; flex-direction: column; align-items: center; gap: 20px">
-<a href="https://skolmagi.nu/store/py-pedagogik/" style="display: inline-flex; align-items: center; justify-content: center; gap: 10px; box-sizing: border-box; width: 360px; max-width: 100%; min-height: 56px; padding: 0 24px; border-radius: 999px; background: #E3B3BE; color: #4E3A55; border: 3px solid #4E3A55; font-weight: 700; font-size: 18px; text-align: center; text-decoration: none; box-shadow: 4px 4px 0 #4E3A55; position: relative">Vårt material på Skolmagi<img src="bilder/trollstav-stjarnor.png" alt="" aria-hidden="true" style="position: absolute; left: -16px; top: 50%; width: 80px; height: auto; transform: translateY(-50%) rotate(-8deg); pointer-events: none; filter: drop-shadow(0 4px 8px rgba(78, 58, 85, 0.25))"></a>
-<a href="https://teachacademy.se/kreator/py-pedagogik/" style="display: inline-flex; align-items: center; justify-content: center; gap: 10px; box-sizing: border-box; width: 360px; max-width: 100%; min-height: 56px; padding: 0 24px; border-radius: 999px; background: #E3B3BE; color: #4E3A55; border: 3px solid #4E3A55; font-weight: 700; font-size: 18px; text-align: center; text-decoration: none; box-shadow: 4px 4px 0 #4E3A55; position: relative">Vårt material på Teach Academy<img src="bilder/anteckningsbocker.png" alt="" aria-hidden="true" style="position: absolute; right: -30px; top: 50%; width: 72px; height: auto; transform: translateY(-50%) rotate(10deg); pointer-events: none; filter: drop-shadow(0 4px 8px rgba(78, 58, 85, 0.25))"></a>
-<img src="bilder/petra-och-yvonne-tecknad.jpg" alt="Tecknad bild av Petra och Yvonne i ett lekrum med bildstöd, timer, fidgetleksaker och böcker" style="width: 100%; display: block; height: auto; border-radius: 36px; border: 3px solid #4E3A55">
-</div>
-<div style="flex: 1 1 560px; min-width: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); grid-auto-rows: 1fr; gap: 24px">
-<div style="background: #FFFFFF; border: 3px solid #4E3A55; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
-<img src="bilder/pratbubbla.png" alt="" style="width: 88px; height: 88px; object-fit: contain">
-<h3 style="margin: 0; font-family: Quantico, sans-serif; font-size: 22px; font-weight: 700">Social träning och självutveckling</h3>
-<p style="margin: 0; font-size: 17px; line-height: 1.6">Att förstå sig själv och andra, hantera känslor och fungera tillsammans.</p>
-<details class="py-exempel" style="margin-top: auto; padding-top: 4px; position: relative">
-<summary style="list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; font-weight: 700; font-size: 16px; background: #C5D6BE; border: 2px solid #4E3A55; border-radius: 999px; padding: 6px 16px">Se exempel<span class="py-pilned" aria-hidden="true" style="display: inline-block">▾</span></summary>
-<div class="py-ned" style="position: absolute; z-index: 30; top: calc(100% + 12px); left: -14px; right: -14px; background: #FFFFFF; border: 3px solid #4E3A55; border-radius: 22px; padding: 14px; box-shadow: 6px 6px 0 #B8A0DE; display: flex; flex-direction: column; gap: 8px">
-<img src="bilder/exempel/jag-tror-jag-vet.png" alt="Arbetsblad ”Jag tror eller jag vet?” med rutorna Händelse, Jag vet och Jag tror" loading="lazy" style="width: 100%; height: auto; display: block; border: 2px solid #4E3A55; border-radius: 16px; background: #FFFFFF">
-<p style="margin: 0; font-size: 15px; font-style: italic">Exempel: Jag tror eller jag vet?</p>
-</div>
-</details>
-</div>
-<div style="background: #FFFFFF; border: 3px solid #4E3A55; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
-<img src="bilder/mobil.png" alt="" style="width: 88px; height: 88px; object-fit: contain">
-<h3 style="margin: 0; font-family: Quantico, sans-serif; font-size: 22px; font-weight: 700">Lättare material för äldre elever</h3>
-<p style="margin: 0; font-size: 17px; line-height: 1.6">Tydligt och åldersanpassat. För att alla förtjänar att känna sig respekterade i lärandet.</p>
-<details class="py-exempel" style="margin-top: auto; padding-top: 4px; position: relative">
-<summary style="list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; font-weight: 700; font-size: 16px; background: #D9C8EE; border: 2px solid #4E3A55; border-radius: 999px; padding: 6px 16px">Se exempel<span class="py-pilned" aria-hidden="true" style="display: inline-block">▾</span></summary>
-<div class="py-ned" style="position: absolute; z-index: 30; top: calc(100% + 12px); left: -14px; right: -14px; background: #FFFFFF; border: 3px solid #4E3A55; border-radius: 22px; padding: 14px; box-shadow: 6px 6px 0 #B8A0DE; display: flex; flex-direction: column; gap: 8px">
-<img src="bilder/exempel/skrivtrappan.png" alt="Skrivtrappan steg 1: välj en fråga och ta ställning ja eller nej" loading="lazy" style="width: 100%; height: auto; display: block; border: 2px solid #4E3A55; border-radius: 16px; background: #FFFFFF">
-<p style="margin: 0; font-size: 15px; font-style: italic">Exempel: Skrivtrappan</p>
-</div>
-</details>
-</div>
-<div style="background: #FFFFFF; border: 3px solid #4E3A55; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
-<img src="bilder/penna.png" alt="" style="width: 88px; height: 88px; object-fit: contain">
-<h3 style="margin: 0; font-family: Quantico, sans-serif; font-size: 22px; font-weight: 700">Arbetsblad, bildstöd och presentationer</h3>
-<p style="margin: 0; font-size: 17px; line-height: 1.6">Tydlighet, integritet och tydlig arbetsgång. Eleverna ska förstå syfte och mål!</p>
-<details class="py-exempel" style="margin-top: auto; padding-top: 4px; position: relative">
-<summary style="list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; font-weight: 700; font-size: 16px; background: #F7D2B5; border: 2px solid #4E3A55; border-radius: 999px; padding: 6px 16px">Se exempel<span class="py-pilned" aria-hidden="true" style="display: inline-block">▾</span></summary>
-<div class="py-ned" style="position: absolute; z-index: 30; top: calc(100% + 12px); left: -14px; right: -14px; background: #FFFFFF; border: 3px solid #4E3A55; border-radius: 22px; padding: 14px; box-shadow: 6px 6px 0 #B8A0DE; display: flex; flex-direction: column; gap: 8px">
-<img src="bilder/exempel/amira-time.png" alt="Arbetsblad från Amira Time i engelska, avsnittet The Smell, med glosor att para ihop" loading="lazy" style="width: 100%; height: auto; display: block; border: 2px solid #4E3A55; border-radius: 16px; background: #FFFFFF">
-<p style="margin: 0; font-size: 15px; font-style: italic">Exempel: Amira Time</p>
-</div>
-</details>
-</div>
-<div style="background: #FFFFFF; border: 3px solid #4E3A55; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
-<img src="bilder/mugg.png" alt="" style="width: 88px; height: 88px; object-fit: contain">
-<h3 style="margin: 0; font-family: Quantico, sans-serif; font-size: 22px; font-weight: 700">Fortbildningsmaterial för pedagoger</h3>
-<p style="margin: 0; font-size: 17px; line-height: 1.6">Färdigt material för APT, kollegialt lärande, egen fördjupning eller inspiration.</p>
-<details class="py-exempel" style="margin-top: auto; padding-top: 4px; position: relative">
-<summary style="list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; font-weight: 700; font-size: 16px; background: #B9CCF0; border: 2px solid #4E3A55; border-radius: 999px; padding: 6px 16px">Se exempel<span class="py-pilned" aria-hidden="true" style="display: inline-block">▾</span></summary>
-<div class="py-ned" style="position: absolute; z-index: 30; top: calc(100% + 12px); left: -14px; right: -14px; background: #FFFFFF; border: 3px solid #4E3A55; border-radius: 22px; padding: 14px; box-shadow: 6px 6px 0 #B8A0DE; display: flex; flex-direction: column; gap: 8px">
-<img src="bilder/exempel/analysmodellen.png" alt="Bild ur fortbildningen: analysmodellen i fyra steg för case-arbete" loading="lazy" style="width: 100%; height: auto; display: block; border: 2px solid #4E3A55; border-radius: 16px; background: #FFFFFF">
-<p style="margin: 0; font-size: 15px; font-style: italic">Exempel: Case-arbete: analysmodellen</p>
-</div>
-</details>
-</div>
-</div>
-</div>
-</div>
-</section>
+    <section id="galleri" class="ton">
+      <div class="ram">
+        <div class="rubrik"><p class="over">Galleri</p><h2>Från vår vardag</h2>
+        <p>Glimtar från klassrummen där materialet används på riktigt: bildstöd, sensoriska verktyg och stunder av skapande och samtal.</p></div>
+        <ul class="bilderna">
+        <li style="--k:0.7500;--rad:2.2500"><figure><a class="forstora" href="bilder/gymnasiet-1200.webp" data-grupp="galleri" data-text="En trygg elev uttrycker vad hen känner"><img src="bilder/gymnasiet-560.webp" srcset="bilder/gymnasiet-560.webp 560w, bilder/gymnasiet-1200.webp 1050w" sizes="(max-width: 760px) 46vw, 480px" width="1050" height="1400" alt="Lapp på en bänk: Jag är inte redo å börja på gymnasiet" loading="lazy" decoding="async"></a><figcaption>En trygg elev uttrycker vad hen känner</figcaption></figure></li>
+        <li style="--k:0.7500;--rad:2.2500"><figure><a class="forstora" href="bilder/sensoriska-verktyg-1200.webp" data-grupp="galleri" data-text="Sensoriska verktyg: vilken är din favorit?"><img src="bilder/sensoriska-verktyg-560.webp" srcset="bilder/sensoriska-verktyg-560.webp 560w, bilder/sensoriska-verktyg-1200.webp 1050w" sizes="(max-width: 760px) 46vw, 480px" width="1050" height="1400" alt="Fidgets och sensoriska verktyg på ett bord" loading="lazy" decoding="async"></a><figcaption>Sensoriska verktyg: vilken är din favorit?</figcaption></figure></li>
+        <li style="--k:0.7500;--rad:2.2500"><figure><a class="forstora" href="bilder/samtalstarningar-1200.webp" data-grupp="galleri" data-text="Samtalstärningar"><img src="bilder/samtalstarningar-560.webp" srcset="bilder/samtalstarningar-560.webp 560w, bilder/samtalstarningar-1200.webp 1050w" sizes="(max-width: 760px) 46vw, 480px" width="1050" height="1400" alt="Samtalstärningar med bildstöd: Jag är, Jag gillar, Chill" loading="lazy" decoding="async"></a><figcaption>Samtalstärningar</figcaption></figure></li>
+        <li style="--k:1.3333;--rad:3.6667"><figure><a class="forstora" href="bilder/kanslokort-1200.webp" data-grupp="galleri" data-text="Navigera känslor"><img src="bilder/kanslokort-560.webp" srcset="bilder/kanslokort-560.webp 560w, bilder/kanslokort-1200.webp 1200w" sizes="(max-width: 760px) 46vw, 480px" width="1200" height="900" alt="Whiteboard med känslokort, timer och dagsschema med bildstöd" loading="lazy" decoding="async"></a><figcaption>Navigera känslor</figcaption></figure></li>
+        <li style="--k:1.0000;--rad:3.6667"><figure><a class="forstora" href="bilder/skapande-1200.webp" data-grupp="galleri" data-text="Skapande tillsammans"><img src="bilder/skapande-560.webp" srcset="bilder/skapande-560.webp 560w, bilder/skapande-1200.webp 1200w" sizes="(max-width: 760px) 46vw, 480px" width="1200" height="1200" alt="Elever målar med svampverktyg runt ett bord" loading="lazy" decoding="async"></a><figcaption>Skapande tillsammans</figcaption></figure></li>
+        <li style="--k:1.3333;--rad:3.6667"><figure><a class="forstora" href="bilder/kommunikationskort-1200.webp" data-grupp="galleri" data-text="Individanpassad knippa"><img src="bilder/kommunikationskort-560.webp" srcset="bilder/kommunikationskort-560.webp 560w, bilder/kommunikationskort-1200.webp 1200w" sizes="(max-width: 760px) 46vw, 480px" width="1200" height="900" alt="Individanpassad knippa med kommunikationskort på en nyckelring: vill vara med, inte prata" loading="lazy" decoding="async"></a><figcaption>Individanpassad knippa</figcaption></figure></li>
+        <li style="--k:0.5621;--rad:2.1588"><figure><a class="forstora" href="bilder/naringskedja-1200.webp" data-grupp="galleri" data-text="Näringskedja med bildstöd"><img src="bilder/naringskedja-560.webp" srcset="bilder/naringskedja-560.webp 560w, bilder/naringskedja-1200.webp 787w" sizes="(max-width: 760px) 46vw, 480px" width="787" height="1400" alt="Elev arbetar med näringskedja med bildstöd" loading="lazy" decoding="async"></a><figcaption>Näringskedja med bildstöd</figcaption></figure></li>
+        <li style="--k:0.7071;--rad:2.1588"><figure><a class="forstora" href="bilder/hoglasning-1200.webp" data-grupp="galleri" data-text="Högläsning för kamraterna"><img src="bilder/hoglasning-560.webp" srcset="bilder/hoglasning-560.webp 560w, bilder/hoglasning-1200.webp 990w" sizes="(max-width: 760px) 46vw, 480px" width="990" height="1400" alt="Elev håller högläsning för kamraterna, med bildstöd på tavlan" loading="lazy" decoding="async"></a><figcaption>Högläsning för kamraterna</figcaption></figure></li>
+        <li style="--k:0.8895;--rad:2.1588"><figure><a class="forstora" href="bilder/bakning-1200.webp" data-grupp="galleri" data-text="Baka med stöd: handskar på och bildstöd redo!"><img src="bilder/bakning-560.webp" srcset="bilder/bakning-560.webp 560w, bilder/bakning-1200.webp 1200w" sizes="(max-width: 760px) 46vw, 480px" width="1200" height="1349" alt="Händer i handskar bakar efter ett recept med bildstöd" loading="lazy" decoding="async"></a><figcaption>Baka med stöd: handskar på och bildstöd redo!</figcaption></figure></li>
+        </ul>
+      </div>
+    </section>
+  </main>
 
-<section id="pa-gang" style="padding: 0 24px 88px">
-<div style="max-width: 1160px; margin: 0 auto; background: #D9C8EE; border: 3px solid #4E3A55; border-radius: 40px; padding: 48px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 40px; align-items: center">
-<div style="flex: 999 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
-<p style="margin: 0; font-family: Syncopate, sans-serif; font-weight: 700; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase">På gång</p>
-<h2 style="margin: 0; font-family: 'Zen Dots', sans-serif; font-weight: 400; font-size: 36px; line-height: 1.15">Interaktiva digitala läromedel</h2>
-<p style="margin: 0; font-size: 19px; line-height: 1.6; max-width: 600px">Just nu arbetar vi med interaktiva digitala läromedel för differentiering, social träning och anpassningar. Håll utkik, snart finns de här!</p>
-<span style="align-self: flex-start; display: inline-flex; align-items: center; min-height: 54px; padding: 0 28px; border-radius: 999px; background: #FFFFFF; border: 2px solid #4E3A55; color: #4E3A55; font-weight: 700; font-size: 18px">Kommer snart</span>
-</div>
-<img src="bilder/interaktiva-laromedel.png" alt="Interaktiva digitala läromedel: dator, glödlampa, evighetstecken och böcker" style="flex: 1 1 320px; min-width: 0; max-width: 400px; width: 100%; height: auto; display: block">
-</div>
-</section>
+  <footer>
+    <div class="ram fot">
+      <div><p class="fot-namn">PY Pedagogik</p><p>TAKK för att du tittar in!</p></div>
+      <ul>
+        <li><a href="mailto:kontakt@pypedagogik.se">kontakt@pypedagogik.se</a></li>
+        <li><a href="https://www.instagram.com/pypedagogik">Instagram: @pypedagogik</a></li>
+      </ul>
+      <ul>
+        <li><a href="https://skolmagi.nu/store/py-pedagogik/">Vår butik på Skolmagi</a></li>
+        <li><a href="https://teachacademy.se/kreator/py-pedagogik/">Vår butik på Teach Academy</a></li>
+      </ul>
+    </div>
+  </footer>
 
-<section id="om-oss" style="background: #F7E0D0; padding: 88px 24px">
-<div style="max-width: 1160px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
-<div style="flex: 1 1 360px; min-width: 0; max-width: 480px; display: grid; grid-template-columns: 1fr 1fr; gap: 20px">
-<figure style="margin: 0; display: flex; flex-direction: column; align-items: center; gap: 10px">
-<img src="bilder/petra.png" alt="Petra" style="display: block; width: 100%; height: auto">
-<figcaption style="width: 100%; display: flex; justify-content: center">
-<details class="py-person" style="position: relative">
-<summary aria-label="Läs mer om Petra" style="list-style: none; cursor: pointer; position: relative; display: inline-block; font-family: 'Zen Dots', sans-serif; font-weight: 400; font-size: 20px; background: #C5D6BE; border: 2px solid #4E3A55; border-radius: 999px; padding: 4px 34px 4px 18px">Petra<img src="bilder/pil-gron.png" alt="" aria-hidden="true" class="py-pil" style="position: absolute; left: calc(100% - 26px); top: 50%; height: 46px; width: auto; z-index: 2"></summary>
-<div class="py-kort" role="dialog" aria-label="Om Petra" style="position: fixed; z-index: 60; top: 50%; left: 50%; transform: translate(-50%, -50%); width: min(720px, 92vw); max-height: 90vh; overflow-y: auto; background: #FFFFFF; border: 3px solid #4E3A55; border-radius: 28px; padding: 24px; box-sizing: border-box; box-shadow: 8px 8px 0 #C5D6BE; text-align: left; font-size: 17px; line-height: 1.6; display: flex; flex-wrap: wrap; gap: 24px; align-items: center; justify-content: center; font-family: inherit; cursor: auto">
-<img src="bilder/petra-foto.jpg" alt="Petra i beige hoodie och gröna byxor tecknar med händerna" style="display: block; flex: 0 0 auto; width: min(260px, 70vw); height: auto; border-radius: 18px; border: 2px solid #4E3A55">
-<div style="flex: 1 1 280px; min-width: 0">
-<p style="margin: 0 0 12px; font-family: 'Zen Dots', sans-serif; font-size: 26px">Petra</p>
-<p style="margin: 0 0 10px">Jag har arbetat mest i anpassad skola och är i dag en del av elevhälsoteamet (EHT) på en resursenhet.</p><p style="margin: 0 0 10px">Det jag tycker allra mest om är att vara detektiv: att nysta i vad just den här eleven behöver och skapa kreativa lösningar. Jag är övertygad om att det inte finns något barn som inte kan lära sig något.</p><p style="margin: 0">Samarbetet med vårdnadshavare och andra trygga vuxna runt eleven är avgörande. Digital utveckling tycker jag är både roligt och viktigt, och åldersadekvat material är tyvärr en bristvara. Det vill vi ändra på!</p><p style="margin: 16px 0 0; display: flex; align-items: center; gap: 10px; font-weight: 700"><img src="bilder/brev-stjarna.png" alt="" aria-hidden="true" style="width: 68px; height: auto; flex: 0 0 auto; transform: rotate(-6deg); filter: drop-shadow(0 2px 4px rgba(78, 58, 85, 0.2))"><a href="mailto:petra@pypedagogik.se" style="color: #4E3A55; text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere">petra@pypedagogik.se</a></p>
-</div>
-</div>
-</details>
-</figcaption>
-</figure>
-<figure style="margin: 0; display: flex; flex-direction: column; align-items: center; gap: 10px">
-<img src="bilder/yvonne.png" alt="Yvonne" style="display: block; width: 100%; height: auto">
-<figcaption style="width: 100%; display: flex; justify-content: center">
-<details class="py-person" style="position: relative">
-<summary aria-label="Läs mer om Yvonne" style="list-style: none; cursor: pointer; position: relative; display: inline-block; font-family: 'Zen Dots', sans-serif; font-weight: 400; font-size: 20px; background: #D9C8EE; border: 2px solid #4E3A55; border-radius: 999px; padding: 4px 34px 4px 18px">Yvonne<img src="bilder/pil-lila.png" alt="" aria-hidden="true" class="py-pil" style="position: absolute; left: calc(100% - 26px); top: 50%; height: 46px; width: auto; z-index: 2"></summary>
-<div class="py-kort" role="dialog" aria-label="Om Yvonne" style="position: fixed; z-index: 60; top: 50%; left: 50%; transform: translate(-50%, -50%); width: min(720px, 92vw); max-height: 90vh; overflow-y: auto; background: #FFFFFF; border: 3px solid #4E3A55; border-radius: 28px; padding: 24px; box-sizing: border-box; box-shadow: 8px 8px 0 #D9C8EE; text-align: left; font-size: 17px; line-height: 1.6; display: flex; flex-wrap: wrap; gap: 24px; align-items: center; justify-content: center; font-family: inherit; cursor: auto">
-<img src="bilder/yvonne-foto.jpg" alt="Yvonne i lila stickad tröja tecknar med händerna" style="display: block; flex: 0 0 auto; width: min(260px, 70vw); height: auto; border-radius: 18px; border: 2px solid #4E3A55">
-<div style="flex: 1 1 280px; min-width: 0">
-<p style="margin: 0 0 12px; font-family: 'Zen Dots', sans-serif; font-size: 26px">Yvonne</p>
-<p style="margin: 0 0 10px">Jag har en bakgrund i förskolan och arbetar i dag med yngre elever. Jag har också erfarenhet av att undervisa i ämnen och ämnesområden i anpassad skola.</p><p style="margin: 0 0 10px">Jag tror på att alla kan, med rätt förutsättningar. Struktur ska man inte glömma bort: tydliga regler och rutiner ger trygghet. Och bildstöd är king!</p><p style="margin: 0">Det ska vara kul att gå i skolan och att lära sig. Därför arbetar jag med variation i repetitionen, en viktig balansgång.</p><p style="margin: 16px 0 0; display: flex; align-items: center; gap: 10px; font-weight: 700"><img src="bilder/brev-hjarta.png" alt="" aria-hidden="true" style="width: 68px; height: auto; flex: 0 0 auto; transform: rotate(-6deg); filter: drop-shadow(0 2px 4px rgba(78, 58, 85, 0.2))"><a href="mailto:yvonne@pypedagogik.se" style="color: #4E3A55; text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere">yvonne@pypedagogik.se</a></p>
-</div>
-</div>
-</details>
-</figcaption>
-</figure>
-</div>
-<div style="flex: 999 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
-<p style="margin: 0; font-family: Syncopate, sans-serif; font-weight: 700; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase">Om oss</p>
-<div style="display: flex; align-items: center; gap: 16px; flex-wrap: wrap">
-<h2 style="margin: 0; font-family: 'Zen Dots', sans-serif; font-weight: 400; font-size: 40px; line-height: 1.15">Hej, vi är Petra och Yvonne!</h2>
-<img src="bilder/solglasogon.png" alt="" style="width: 120px; height: auto">
-</div>
-<p style="margin: 0; font-size: 19px; line-height: 1.7">Vi är två speciallärare med ett stort hjärta för elever som tänker, lär och kommunicerar på sitt eget sätt. Vi tror på ett relationellt förhållningssätt och trygga vuxna runt eleven för att lyckas.</p>
-<p style="margin: 0; font-size: 19px; line-height: 1.7">När eleven förstår vad som förväntas, vågar försöka och får lyckas växer både självkänslan och lusten att lära. Vi hoppas kunna bidra med inspiration, tankar och konkret material för att alla barn och unga förtjänar att lyckas.</p>
-</div>
-</div>
-</section>
-
-<section id="galleri" style="padding: 88px 24px">
-<div style="max-width: 1160px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
-<div style="display: flex; flex-direction: column; gap: 12px; align-items: center; text-align: center">
-<p style="margin: 0; font-family: Syncopate, sans-serif; font-weight: 700; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase">Galleri</p>
-<img src="bilder/hjarta-regnbage.png" alt="" style="width: 100px; height: auto; display: block; transform: rotate(-6deg)">
-<h2 style="margin: 0; font-family: 'Zen Dots', sans-serif; font-weight: 400; font-size: 40px">Från vår vardag</h2>
-<p style="margin: 0; font-size: 19px; line-height: 1.6">Glimtar från klassrummen där materialet används på riktigt: bildstöd, sensoriska verktyg och stunder av skapande och samtal.</p>
-</div>
-<div style="position: relative; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 32px">
-<img src="bilder/blomma-rutig.png" alt="" aria-hidden="true" style="position: absolute; z-index: 5; top: -40px; left: -22px; width: 112px; height: auto; transform: rotate(-12deg); pointer-events: none; filter: drop-shadow(0 4px 8px rgba(78, 58, 85, 0.2))">
-<img src="bilder/gameboy.png" alt="" aria-hidden="true" style="position: absolute; z-index: 5; top: -44px; right: -18px; width: 78px; height: auto; transform: rotate(9deg); pointer-events: none; filter: drop-shadow(0 4px 8px rgba(78, 58, 85, 0.2))">
-<img src="bilder/surfplatta.png" alt="" aria-hidden="true" style="position: absolute; z-index: 5; top: 31%; left: -30px; width: 84px; height: auto; transform: rotate(-8deg); pointer-events: none; filter: drop-shadow(0 4px 8px rgba(78, 58, 85, 0.2))">
-<img src="bilder/tangle.png" alt="" aria-hidden="true" style="position: absolute; z-index: 5; top: 63%; right: -26px; width: 92px; height: auto; transform: rotate(14deg); pointer-events: none; filter: drop-shadow(0 4px 8px rgba(78, 58, 85, 0.2))">
-<img src="bilder/popit.png" alt="" aria-hidden="true" style="position: absolute; z-index: 5; bottom: 58px; left: -26px; width: 96px; height: auto; transform: rotate(-10deg); pointer-events: none; filter: drop-shadow(0 4px 8px rgba(78, 58, 85, 0.2))">
-<img class="py-mitt" src="bilder/emoji-stjarnogon.png" alt="" aria-hidden="true" style="position: absolute; z-index: 5; left: calc(33.333% - 5.333px); top: 15%; width: 96px; height: auto; transform: translate(-50%, -50%) rotate(-8deg); pointer-events: none; filter: drop-shadow(0 4px 8px rgba(78, 58, 85, 0.2))">
-<img class="py-mitt" src="bilder/tankemoln.png" alt="" aria-hidden="true" style="position: absolute; z-index: 5; left: calc(66.667% + 5.333px); top: 44%; width: 100px; height: auto; transform: translate(-50%, -50%) rotate(6deg); pointer-events: none; filter: drop-shadow(0 4px 8px rgba(78, 58, 85, 0.2))">
-<img class="py-mitt" src="bilder/spinner.png" alt="" aria-hidden="true" style="position: absolute; z-index: 5; left: calc(33.333% - 5.333px); top: 71%; width: 84px; height: auto; transform: translate(-50%, -50%) rotate(12deg); pointer-events: none; filter: drop-shadow(0 4px 8px rgba(78, 58, 85, 0.2))">
-<img class="py-mitt" src="bilder/fidgetkub.png" alt="" aria-hidden="true" style="position: absolute; z-index: 5; left: calc(66.667% + 5.333px); top: 86%; width: 78px; height: auto; transform: translate(-50%, -50%) rotate(-10deg); pointer-events: none; filter: drop-shadow(0 4px 8px rgba(78, 58, 85, 0.2))">
-<img src="bilder/stjarna-fluffig.png" alt="" aria-hidden="true" style="position: absolute; z-index: 5; bottom: 70px; right: -22px; width: 104px; height: auto; transform: rotate(10deg); pointer-events: none; filter: drop-shadow(0 4px 8px rgba(78, 58, 85, 0.2))">
-<figure style="margin: 0; display: flex; flex-direction: column; gap: 12px">
-<img src="bilder/galleri/gymnasiet.jpg" alt="Lapp på en bänk: Jag är inte redo å börja på gymnasiet" loading="lazy" style="display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: center 70%; border-radius: 28px; border: 3px solid #4E3A55; box-shadow: 6px 6px 0 #D9C8EE">
-<figcaption style="font-weight: 700; font-size: 17px">Tankar inför gymnasiet</figcaption>
-</figure>
-<figure style="margin: 0; display: flex; flex-direction: column; gap: 12px">
-<img src="bilder/galleri/sensoriska-verktyg.jpg" alt="Fidgets och sensoriska verktyg på ett bord" loading="lazy" style="display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: center; border-radius: 28px; border: 3px solid #4E3A55; box-shadow: 6px 6px 0 #C5D6BE">
-<figcaption style="font-weight: 700; font-size: 17px">Sensoriska verktyg: vilken är din favorit?</figcaption>
-</figure>
-<figure style="margin: 0; display: flex; flex-direction: column; gap: 12px">
-<img src="bilder/galleri/samtalstarningar.jpg" alt="Samtalstärningar med bildstöd: Jag är, Jag gillar, Chill" loading="lazy" style="display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: center 60%; border-radius: 28px; border: 3px solid #4E3A55; box-shadow: 6px 6px 0 #F7D2B5">
-<figcaption style="font-weight: 700; font-size: 17px">Samtalstärningar</figcaption>
-</figure>
-<figure style="margin: 0; display: flex; flex-direction: column; gap: 12px">
-<img src="bilder/galleri/kanslokort.jpg" alt="Whiteboard med känslokort, timer och dagsschema med bildstöd" loading="lazy" style="display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: center; border-radius: 28px; border: 3px solid #4E3A55; box-shadow: 6px 6px 0 #B9CCF0">
-<figcaption style="font-weight: 700; font-size: 17px">Navigera känslor</figcaption>
-</figure>
-<figure style="margin: 0; display: flex; flex-direction: column; gap: 12px">
-<img src="bilder/galleri/skapande.jpg" alt="Elever målar med svampverktyg runt ett bord" loading="lazy" style="display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: center; border-radius: 28px; border: 3px solid #4E3A55; box-shadow: 6px 6px 0 #E3B3BE">
-<figcaption style="font-weight: 700; font-size: 17px">Skapande tillsammans</figcaption>
-</figure>
-<figure style="margin: 0; display: flex; flex-direction: column; gap: 12px">
-<img src="bilder/galleri/kommunikationskort.jpg" alt="Individanpassad knippa med kommunikationskort på en nyckelring: vill vara med, inte prata" loading="lazy" style="display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: center; border-radius: 28px; border: 3px solid #4E3A55; box-shadow: 6px 6px 0 #D9C8EE">
-<figcaption style="font-weight: 700; font-size: 17px">Individanpassad knippa</figcaption>
-</figure>
-<figure style="margin: 0; display: flex; flex-direction: column; gap: 12px">
-<img src="bilder/galleri/naringskedja.jpg" alt="Elev arbetar med näringskedja med bildstöd" loading="lazy" style="display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: center 60%; border-radius: 28px; border: 3px solid #4E3A55; box-shadow: 6px 6px 0 #C5D6BE">
-<figcaption style="font-weight: 700; font-size: 17px">Näringskedja med bildstöd</figcaption>
-</figure>
-<figure style="margin: 0; display: flex; flex-direction: column; gap: 12px">
-<img src="bilder/galleri/hoglasning.jpg" alt="Elev håller högläsning för kamraterna, med bildstöd på tavlan" loading="lazy" style="display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: center 40%; border-radius: 28px; border: 3px solid #4E3A55; box-shadow: 6px 6px 0 #F7D2B5">
-<figcaption style="font-weight: 700; font-size: 17px">Högläsning för kamraterna</figcaption>
-</figure>
-<figure style="margin: 0; display: flex; flex-direction: column; gap: 12px">
-<img src="bilder/galleri/bakning.jpg" alt="Händer i handskar bakar efter ett recept med bildstöd" loading="lazy" style="display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: center 60%; border-radius: 28px; border: 3px solid #4E3A55; box-shadow: 6px 6px 0 #B9CCF0">
-<figcaption style="font-weight: 700; font-size: 17px">Baka med stöd: handskar på och bildstöd redo!</figcaption>
-</figure>
-</div>
-</div>
-</section>
-
-<footer style="background: #4E3A55; color: #FBEFE3; padding: 56px 24px">
-<div style="max-width: 1160px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 32px; justify-content: space-between; align-items: flex-start">
-<div style="display: flex; flex-direction: column; gap: 10px">
-<div style="font-family: 'Zen Dots', sans-serif; font-weight: 400; font-size: 26px">PY Pedagogik</div>
-<p style="margin: 0; font-size: 17px; color: #F7D2B5">TAKK för att du tittar in!</p>
-</div>
-<div style="display: flex; flex-direction: column; gap: 12px; font-size: 17px">
-<a href="mailto:kontakt@pypedagogik.se" style="color: #F7D2B5">kontakt@pypedagogik.se</a>
-<a href="https://www.instagram.com/pypedagogik" style="color: #F7D2B5">Instagram: @pypedagogik</a>
-<a href="https://skolmagi.nu/store/py-pedagogik/" style="color: #F7D2B5">Vår butik på Skolmagi</a>
-</div>
-</div>
-</footer>
-<div aria-hidden="true" style="height: 20px; background-color: #FBEFE3; background-image: repeating-conic-gradient(#D9C8EE 0 25%, #FBEFE3 0 50%); background-size: 20px 20px"></div>
-
-</div>
+  <dialog id="om-petra" class="om-dialog" aria-labelledby="om-petra-namn">
+    <button type="button" class="stang" aria-label="Stäng" data-stang><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+    <div class="om-bild"><svg class="om-ikon" aria-hidden="true"><use href="#i-pussel"/></svg><svg class="om-ikon" aria-hidden="true"><use href="#i-lampa"/></svg><svg class="om-evig" aria-hidden="true"><use href="#i-evig"/></svg><img src="bilder/petra-helfigur-680.webp" width="680" height="1175" alt="Petra i lila hoodie med grön axelväska" loading="lazy" decoding="async"></div>
+    <div class="om-text"><h2 id="om-petra-namn" tabindex="-1">Petra</h2><p>Jag har arbetat mest i anpassad skola och är i dag en del av elevhälsoteamet (EHT) på en resursenhet.</p><p>Det jag tycker allra mest om är att vara detektiv: att nysta i vad just den här eleven behöver och skapa kreativa lösningar. Jag är övertygad om att det inte finns något barn som inte kan lära sig något.</p><p>Samarbetet med vårdnadshavare och andra trygga vuxna runt eleven är avgörande. Digital utveckling tycker jag är både roligt och viktigt, och åldersadekvat material är tyvärr en bristvara. Det vill vi ändra på!</p>
+      <p class="mejl"><svg class="brev" aria-hidden="true"><use href="#i-brev-stjarna"/></svg><a href="mailto:petra@pypedagogik.se">petra@pypedagogik.se</a></p></div>
+  </dialog>
+  <dialog id="om-yvonne" class="om-dialog" aria-labelledby="om-yvonne-namn">
+    <button type="button" class="stang" aria-label="Stäng" data-stang><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+    <div class="om-bild"><svg class="om-ikon" aria-hidden="true"><use href="#i-bok"/></svg><svg class="om-ikon" aria-hidden="true"><use href="#i-hjarta"/></svg><svg class="om-evig" aria-hidden="true"><use href="#i-evig"/></svg><img src="bilder/yvonne-helfigur-680.webp" width="680" height="1175" alt="Yvonne i lila stickad tröja med korslagda armar" loading="lazy" decoding="async"></div>
+    <div class="om-text"><h2 id="om-yvonne-namn" tabindex="-1">Yvonne</h2><p>Jag har en bakgrund i förskolan och arbetar i dag med yngre elever. Jag har också erfarenhet av att undervisa i ämnen och ämnesområden i anpassad skola.</p><p>Jag tror på att alla kan, med rätt förutsättningar. Struktur ska man inte glömma bort: tydliga regler och rutiner ger trygghet. Och bildstöd är king!</p><p>Det ska vara kul att gå i skolan och att lära sig. Därför arbetar jag med variation i repetitionen, en viktig balansgång.</p>
+      <p class="mejl"><svg class="brev" aria-hidden="true"><use href="#i-brev-hjarta"/></svg><a href="mailto:yvonne@pypedagogik.se">yvonne@pypedagogik.se</a></p></div>
+  </dialog>
+  <dialog id="visare" class="visare" aria-label="Förstorad bild">
+    <button type="button" class="stang" aria-label="Stäng" data-stang><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+    <figure><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" alt=""><figcaption aria-live="polite"></figcaption></figure>
+    <div class="bladdra"><button type="button" data-steg="-1">Föregående</button><button type="button" data-steg="1">Nästa</button></div>
+  </dialog>
+  <script src="sida.js"></script>
 </body>
 </html>
